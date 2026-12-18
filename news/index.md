@@ -2,6 +2,10 @@
 
 ## vscode.tutorials (development version)
 
+- Dotfiles no longer assumes a Census API key from the retired census
+  tutorial in `misc.tutorials`; the exercise has the student request the
+  key directly.
+
 - Antigravity moved to `misc.tutorials`, shortened to a
   sign-in-and-try-it tutorial that sits just before R4DS 1. Its ordering
   slot (5) is left unused here.
