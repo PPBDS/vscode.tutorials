@@ -1,6 +1,6 @@
 Package: vscode.tutorials
 Title: Tutorials for Learning 'VS Code' in GitHub Codespaces
-Version: 0.2.3.9002
+Version: 0.2.4
 Authors@R:
     c(
     person(given = "David",
@@ -26,8 +26,6 @@ URL: https://ppbds.github.io/vscode.tutorials/, https://github.com/PPBDS/vscode.
 Imports:
     learnr2,
     usethis
-Remotes:
-    PPBDS/learnr2
 Suggests:
     ellmer (>= 0.4.2),
     gitcreds,

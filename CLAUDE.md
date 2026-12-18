@@ -9,7 +9,7 @@ rest of the working setup.
 ## Relationship to the base tutorial guide
 
 The base guide
-([`claude-md/tutorials/CLAUDE.md`](https://github.com/PPBDS/ai-rules/blob/main/claude-md/tutorials/CLAUDE.md))
+(in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo)
 is the default contract for tutorials across the project, and **`vscode.tutorials`
 mostly *follows* it.** Its rules for question types, knowledge drops, the
 Introduction/Summary structure, submission evidence (CP/CR, `show_file()`), and the

@@ -597,15 +597,13 @@ The list now shows a token named `Codespaces` with its expiration date, and noth
 
 ### Exercise 3
 
-Your second secret already exists. When you signed up for a Census API key in the census tutorial, the Census Bureau emailed it to you. Find that email. Paste the **first ten characters** of the key below, and no more. We never put a whole key anywhere that is saved.
-
-If you cannot find the email, request a new key at <https://api.census.gov/data/key_signup.html> and click the activation link in the message that arrives.
+Your second secret is a Census API key, which the **tidycensus** package reads from the environment whenever you pull US Census data. Request a free one at <https://api.census.gov/data/key_signup.html> and click the activation link in the message that arrives; the key is in that same email. Paste the **first ten characters** of the key below, and no more. We never put a whole key anywhere that is saved.
 
 ```{r}
 #| label: secrets-5
 #| echo: false
 learnr2::question(
-  "Find the email from the Census Bureau that contains your Census API key, or request a new key at https://api.census.gov/data/key_signup.html and activate it. Paste the first ten characters of the key, and no more.",
+  "Request a free Census API key at https://api.census.gov/data/key_signup.html and click the activation link in the email that arrives. Paste the first ten characters of the key, and no more.",
   type = "reflection",
   show_text = FALSE
 )
@@ -619,7 +617,7 @@ learnr2::question(
 
 ###
 
-A Census key is forty characters of hexadecimal, tied to your email address. In the census tutorial you installed it with `census_api_key(..., install = TRUE)`, which wrote it into a file called `~/.Renviron` on that machine. That file does not exist in this Codespace, and we are not going to create one.
+A Census key is forty characters of hexadecimal, tied to your email address. The usual way to store it is `census_api_key(..., install = TRUE)`, which writes it into a file called `~/.Renviron` on one machine, where it disappears with that machine. No such file exists in this Codespace, and we are not going to create one.
 
 ### Exercise 4
 
