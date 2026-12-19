@@ -2,6 +2,15 @@
 
 ## vscode.tutorials (development version)
 
+- The Devcontainer Dockerfile tutorial follows the image’s v1.3.9
+  Dockerfile: the embedded copy is refreshed (Rocker `r-ver` base, one
+  dated snapshot, course packages last, install debris deleted in each
+  `RUN`), and the exercises that quoted lines which changed are
+  rewritten. The CatBoost and `brms` exercises are replaced by ones on
+  the removed-packages note and the image-size guard; the `agy` exercise
+  now reads its version, build and checksum pins; the workflow excerpt
+  shows the candidate tag and the promote step. Image pins read 1.3.9.
+
 - Dotfiles no longer assumes a Census API key from the retired census
   tutorial in `misc.tutorials`; the exercise has the student request the
   key directly.
